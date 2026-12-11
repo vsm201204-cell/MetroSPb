@@ -1,0 +1,9 @@
+.gradle/
+build/
+.idea/
+*.iml
+out/
+logs/
+*.log
+.DS_Store
+Thumbs.db
