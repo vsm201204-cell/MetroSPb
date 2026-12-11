@@ -4,7 +4,7 @@
     <Appenders>
         <Console name="Console" target="SYSTEM_OUT">
             <PatternLayout
-                    charset="UTF-8"
+                    charset="${sys:stdout.encoding:-UTF-8}"
                     pattern="%d{HH:mm:ss} [%-5level] %c{1} - %msg%n"/>
         </Console>
 
