@@ -4,13 +4,13 @@ package metro.graph;
 import metro.data.MetroGraphFactory;
 import metro.model.Route;
 import metro.model.Station;
-
 import org.junit.Before;
 import org.junit.Test;
 
 import java.util.Optional;
 
-import static org.junit.Assert.*;
+import static org.junit.Assert.assertEquals;
+import static org.junit.Assert.assertTrue;
 
 /**
  * Модульные тесты алгоритма Дейкстры.

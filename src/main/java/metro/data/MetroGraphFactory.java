@@ -7,7 +7,9 @@ import metro.model.Station;
 import java.util.ArrayList;
 import java.util.List;
 
-/** Собирает граф (матрицу смежности) из описаний линий и пересадок. */
+/**
+ * Собирает граф (матрицу смежности) из описаний линий и пересадок.
+ */
 public final class MetroGraphFactory {
 
     /**
@@ -18,6 +20,7 @@ public final class MetroGraphFactory {
 
     /**
      * Создаёт граф по встроенным данным метрополитена.
+     *
      * @return результат операции
      */
     public static MetroGraph createDefault() {
@@ -26,7 +29,8 @@ public final class MetroGraphFactory {
 
     /**
      * Формирует граф из описаний линий и пересадок.
-     * @param lineDefs описания линий
+     *
+     * @param lineDefs  описания линий
      * @param transfers описания пересадок
      * @return результат операции
      */
@@ -71,8 +75,9 @@ public final class MetroGraphFactory {
 
     /**
      * Находит станцию по имени или сообщает об ошибке данных.
+     *
      * @param graph граф метрополитена
-     * @param name название
+     * @param name  название
      * @return результат операции
      * @throws IllegalArgumentException если значение не найдено
      */

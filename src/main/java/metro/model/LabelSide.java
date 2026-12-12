@@ -1,6 +1,8 @@
 package metro.model;
 
-/** Положение подписи станции относительно её значка на схеме. */
+/**
+ * Положение подписи станции относительно её значка на схеме.
+ */
 public enum LabelSide {
     RIGHT("R"), LEFT("L"), ABOVE("A"), BELOW("B"),
     RIGHT_ABOVE("RA"), RIGHT_BELOW("RB"),
@@ -10,6 +12,7 @@ public enum LabelSide {
 
     /**
      * Создаёт и инициализирует объект LabelSide.
+     *
      * @param code код положения подписи
      */
     LabelSide(String code) {
@@ -18,6 +21,7 @@ public enum LabelSide {
 
     /**
      * Преобразует код положения подписи в значение перечисления.
+     *
      * @param code код положения подписи
      * @return результат операции
      * @throws IllegalArgumentException если значение не найдено

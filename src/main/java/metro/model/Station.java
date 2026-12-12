@@ -1,6 +1,8 @@
 package metro.model;
 
-/** Станция метро: вершина графа. Неизменяемый объект. */
+/**
+ * Станция метро: вершина графа. Неизменяемый объект.
+ */
 public final class Station {
     private final int index;   // номер строки/столбца в матрице смежности
     private final String name;
@@ -11,11 +13,12 @@ public final class Station {
 
     /**
      * Создаёт и инициализирует объект Station.
-     * @param index индекс элемента
-     * @param name название
-     * @param line линия метрополитена
-     * @param x горизонтальная координата
-     * @param y вертикальная координата
+     *
+     * @param index     индекс элемента
+     * @param name      название
+     * @param line      линия метрополитена
+     * @param x         горизонтальная координата
+     * @param y         вертикальная координата
      * @param labelSide положение подписи
      */
     public Station(int index, String name, Line line, int x, int y, LabelSide labelSide) {
@@ -29,6 +32,7 @@ public final class Station {
 
     /**
      * Возвращает индекс объекта.
+     *
      * @return индекс объекта
      */
     public int getIndex() {
@@ -37,6 +41,7 @@ public final class Station {
 
     /**
      * Возвращает название объекта.
+     *
      * @return название объекта
      */
     public String getName() {
@@ -45,6 +50,7 @@ public final class Station {
 
     /**
      * Возвращает линию станции.
+     *
      * @return линию станции
      */
     public Line getLine() {
@@ -53,6 +59,7 @@ public final class Station {
 
     /**
      * Возвращает горизонтальную координату.
+     *
      * @return горизонтальную координату
      */
     public int getX() {
@@ -61,6 +68,7 @@ public final class Station {
 
     /**
      * Возвращает вертикальную координату.
+     *
      * @return вертикальную координату
      */
     public int getY() {
@@ -69,6 +77,7 @@ public final class Station {
 
     /**
      * Возвращает положение подписи станции.
+     *
      * @return положение подписи станции
      */
     public LabelSide getLabelSide() {
@@ -77,6 +86,7 @@ public final class Station {
 
     /**
      * Используется выпадающими списками для отображения.
+     *
      * @return название для текстового представления
      */
     @Override

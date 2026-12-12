@@ -2,7 +2,9 @@ package metro.data;
 
 import metro.model.LabelSide;
 
-/** Описание линии в исходных данных: станции, время перегонов и геометрия схемы. */
+/**
+ * Описание линии в исходных данных: станции, время перегонов и геометрия схемы.
+ */
 public final class LineDefinition {
     private final String name;
     private final String[] stationNames;
@@ -13,13 +15,14 @@ public final class LineDefinition {
 
     /**
      * Создаёт и инициализирует объект LineDefinition.
-     * @param labelCodes коды положения подписей через пробел, по одному на станцию:
-     * R, L, A, B, RA, RB, LA, LB
-     * @param name название
+     *
+     * @param labelCodes   коды положения подписей через пробел, по одному на станцию:
+     *                     R, L, A, B, RA, RB, LA, LB
+     * @param name         название
      * @param stationNames названия станций
-     * @param travelTimes время перегонов
-     * @param path координаты ломаной
-     * @param coordinates координаты станций
+     * @param travelTimes  время перегонов
+     * @param path         координаты ломаной
+     * @param coordinates  координаты станций
      */
     public LineDefinition(String name, String[] stationNames, int[] travelTimes,
                           int[][] path, int[][] coordinates, String labelCodes) {
@@ -55,6 +58,7 @@ public final class LineDefinition {
 
     /**
      * Создаёт независимую копию двумерного массива.
+     *
      * @param source исходный массив
      * @return результат операции
      */
@@ -68,6 +72,7 @@ public final class LineDefinition {
 
     /**
      * Возвращает название объекта.
+     *
      * @return название объекта
      */
     public String getName() {
@@ -76,6 +81,7 @@ public final class LineDefinition {
 
     /**
      * Возвращает число станций линии.
+     *
      * @return число станций линии
      */
     public int getStationCount() {
@@ -84,6 +90,7 @@ public final class LineDefinition {
 
     /**
      * Возвращает название станции по индексу.
+     *
      * @param i индекс элемента или перехода
      * @return название станции по индексу
      */
@@ -93,6 +100,7 @@ public final class LineDefinition {
 
     /**
      * Возвращает время перегона по индексу.
+     *
      * @param i индекс элемента или перехода
      * @return время перегона по индексу
      */
@@ -102,6 +110,7 @@ public final class LineDefinition {
 
     /**
      * Возвращает копию координат ломаной линии.
+     *
      * @return копию координат ломаной линии
      */
     public int[][] getPath() {
@@ -110,6 +119,7 @@ public final class LineDefinition {
 
     /**
      * Возвращает горизонтальную координату.
+     *
      * @param i индекс элемента или перехода
      * @return горизонтальную координату
      */
@@ -119,6 +129,7 @@ public final class LineDefinition {
 
     /**
      * Возвращает вертикальную координату.
+     *
      * @param i индекс элемента или перехода
      * @return вертикальную координату
      */
@@ -128,6 +139,7 @@ public final class LineDefinition {
 
     /**
      * Возвращает положение подписи станции.
+     *
      * @param i индекс элемента или перехода
      * @return положение подписи станции
      */

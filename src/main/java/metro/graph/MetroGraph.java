@@ -3,21 +3,15 @@ package metro.graph;
 
 import metro.model.Line;
 import metro.model.Station;
-
 import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
 
-import java.util.ArrayList;
-import java.util.Collections;
-import java.util.HashMap;
-import java.util.List;
-import java.util.Map;
-import java.util.Optional;
+import java.util.*;
 
 /**
  * Взвешенный неориентированный граф метрополитена,
  * представленный матрицей смежности.
- *
+ * <p>
  * Элемент adjacency[i][j] содержит время перемещения
  * между станциями i и j в минутах.
  * Нулевое значение означает отсутствие ребра.
@@ -37,7 +31,7 @@ public final class MetroGraph {
     /**
      * Создает граф на основе списка линий и станций.
      *
-     * @param lines список линий метрополитена
+     * @param lines    список линий метрополитена
      * @param stations список станций метрополитена
      * @throws IllegalArgumentException при некорректных данных
      */
@@ -141,8 +135,8 @@ public final class MetroGraph {
     /**
      * Добавляет неориентированное ребро графа.
      *
-     * @param a первая станция
-     * @param b вторая станция
+     * @param a       первая станция
+     * @param b       вторая станция
      * @param minutes время перемещения в минутах
      * @throws IllegalArgumentException при некорректных данных
      */

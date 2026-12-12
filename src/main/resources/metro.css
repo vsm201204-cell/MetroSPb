@@ -1,20 +1,109 @@
-.root { -fx-font-family: "Segoe UI"; -fx-font-size: 13px; -fx-background-color: #edf0ef; }
-.heading { -fx-font-size: 19px; -fx-font-weight: bold; -fx-text-fill: #20352b; }
-.card {-fx-background-color: white;-fx-background-radius: 12;-fx-border-color: #83b58a;-fx-border-radius: 12;-fx-border-width: 3;}
-.button, .combo-box { -fx-background-radius: 8; -fx-padding: 8 12; }
-.button { -fx-cursor: hand; }
-.primary { -fx-background-color: #21834a; -fx-text-fill: white; -fx-font-weight: bold; }
-.step { -fx-background-color: #f0f7f2; -fx-background-radius: 7; -fx-padding: 9; }
-.scroll-pane, .scroll-pane > .viewport { -fx-background-color: transparent; }
-.button, .combo-box { -fx-background-color: white; -fx-border-color: #83b58a; -fx-border-radius: 8; -fx-padding: 5 10; }
-.button:hover { -fx-background-color: #e4f2e5; }
-.primary { -fx-background-color: #21834a; }
-.primary:hover { -fx-background-color: #176d38; }
-.section { -fx-background-color: white; -fx-border-color: #a7cbaa; -fx-border-radius: 9; -fx-background-radius: 9; -fx-padding: 10; -fx-border-width: 3;}
-.section-title { -fx-text-fill: #287c42; -fx-font-size: 11px; -fx-font-weight: bold; }
-.metric { -fx-background-color: #edf5ed; -fx-background-radius: 7; -fx-padding: 7 3; }
-.metric-value { -fx-font-size: 23px; -fx-font-weight: bold; -fx-text-fill: #21834a; }
-.metric-label { -fx-font-size: 11px; -fx-text-fill: #526854; }
-.route-title { -fx-font-weight: bold; -fx-text-fill: #20352b; }
+.root {
+    -fx-font-family: "Segoe UI";
+    -fx-font-size: 13px;
+    -fx-background-color: #edf0ef;
+}
 
-.metro-map { -fx-background-color: white; -fx-background-radius: 14; -fx-border-color: #83b58a; -fx-border-radius: 14; -fx-border-width: 3; -fx-padding: 3; }
+.heading {
+    -fx-font-size: 19px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #20352b;
+}
+
+.card {
+    -fx-background-color: white;
+    -fx-background-radius: 12;
+    -fx-border-color: #83b58a;
+    -fx-border-radius: 12;
+    -fx-border-width: 3;
+}
+
+.button, .combo-box {
+    -fx-background-radius: 8;
+    -fx-padding: 8 12;
+}
+
+.button {
+    -fx-cursor: hand;
+}
+
+.primary {
+    -fx-background-color: #21834a;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+}
+
+.step {
+    -fx-background-color: #f0f7f2;
+    -fx-background-radius: 7;
+    -fx-padding: 9;
+}
+
+.scroll-pane, .scroll-pane > .viewport {
+    -fx-background-color: transparent;
+}
+
+.button, .combo-box {
+    -fx-background-color: white;
+    -fx-border-color: #83b58a;
+    -fx-border-radius: 8;
+    -fx-padding: 5 10;
+}
+
+.button:hover {
+    -fx-background-color: #e4f2e5;
+}
+
+.primary {
+    -fx-background-color: #21834a;
+}
+
+.primary:hover {
+    -fx-background-color: #176d38;
+}
+
+.section {
+    -fx-background-color: white;
+    -fx-border-color: #a7cbaa;
+    -fx-border-radius: 9;
+    -fx-background-radius: 9;
+    -fx-padding: 10;
+    -fx-border-width: 3;
+}
+
+.section-title {
+    -fx-text-fill: #287c42;
+    -fx-font-size: 11px;
+    -fx-font-weight: bold;
+}
+
+.metric {
+    -fx-background-color: #edf5ed;
+    -fx-background-radius: 7;
+    -fx-padding: 7 3;
+}
+
+.metric-value {
+    -fx-font-size: 23px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #21834a;
+}
+
+.metric-label {
+    -fx-font-size: 11px;
+    -fx-text-fill: #526854;
+}
+
+.route-title {
+    -fx-font-weight: bold;
+    -fx-text-fill: #20352b;
+}
+
+.metro-map {
+    -fx-background-color: white;
+    -fx-background-radius: 14;
+    -fx-border-color: #83b58a;
+    -fx-border-radius: 14;
+    -fx-border-width: 3;
+    -fx-padding: 3;
+}

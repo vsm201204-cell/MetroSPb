@@ -1,6 +1,8 @@
 package metro.data;
 
-/** Описание пересадки между станциями разных линий. */
+/**
+ * Описание пересадки между станциями разных линий.
+ */
 public final class TransferDefinition {
     private final String stationA;
     private final String stationB;
@@ -8,9 +10,10 @@ public final class TransferDefinition {
 
     /**
      * Создаёт и инициализирует объект TransferDefinition.
+     *
      * @param stationA название первой станции
      * @param stationB название второй станции
-     * @param minutes время пересадки в минутах
+     * @param minutes  время пересадки в минутах
      */
     public TransferDefinition(String stationA, String stationB, int minutes) {
         this.stationA = stationA;
@@ -20,6 +23,7 @@ public final class TransferDefinition {
 
     /**
      * Возвращает название первой станции пересадки.
+     *
      * @return название первой станции пересадки
      */
     public String getStationA() {
@@ -28,6 +32,7 @@ public final class TransferDefinition {
 
     /**
      * Возвращает название второй станции пересадки.
+     *
      * @return название второй станции пересадки
      */
     public String getStationB() {
@@ -36,6 +41,7 @@ public final class TransferDefinition {
 
     /**
      * Возвращает длительность пересадки в минутах.
+     *
      * @return длительность пересадки в минутах
      */
     public int getMinutes() {

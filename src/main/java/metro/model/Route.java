@@ -5,13 +5,16 @@ import java.util.Collections;
 import java.util.List;
 import java.util.stream.IntStream;
 
-/** Найденный маршрут: последовательность станций и время каждого перегона. */
+/**
+ * Найденный маршрут: последовательность станций и время каждого перегона.
+ */
 public final class Route {
     private final List<Station> stations;
     private final List<Integer> legTimes; // legTimes.get(i) — время между i-й и (i+1)-й станциями
 
     /**
      * Создаёт и инициализирует объект Route.
+     *
      * @param stations список станций
      * @param legTimes времена переходов
      */
@@ -34,6 +37,7 @@ public final class Route {
 
     /**
      * Возвращает неизменяемую последовательность станций маршрута.
+     *
      * @return неизменяемую последовательность станций маршрута
      */
     public List<Station> getStations() {
@@ -42,6 +46,7 @@ public final class Route {
 
     /**
      * Возвращает первую станцию маршрута.
+     *
      * @return первую станцию маршрута
      */
     public Station getStart() {
@@ -50,6 +55,7 @@ public final class Route {
 
     /**
      * Возвращает последнюю станцию маршрута.
+     *
      * @return последнюю станцию маршрута
      */
     public Station getEnd() {
@@ -58,13 +64,13 @@ public final class Route {
 
     /**
      * Время перегона между станциями i и i+1.
+     *
      * @param i индекс элемента или перехода
      * @return время отдельного перехода
      */
     public int getLegTime(int i) {
         return legTimes.get(i);
     }
-
 
 
     /**
@@ -79,8 +85,10 @@ public final class Route {
                 .mapToInt(Integer::intValue)
                 .sum();
     }
+
     /**
      * Является ли переход между станциями i и i+1 пересадкой на другую линию.
+     *
      * @param i индекс элемента или перехода
      * @return результат операции
      */

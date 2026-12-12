@@ -3,20 +3,15 @@ package metro.graph;
 
 import metro.model.Route;
 import metro.model.Station;
-
 import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
 
-import java.util.ArrayList;
-import java.util.Arrays;
-import java.util.Collections;
-import java.util.List;
-import java.util.Optional;
+import java.util.*;
 
 /**
  * Реализация алгоритма Дейкстры для поиска
  * кратчайшего пути по матрице смежности.
- *
+ * <p>
  * Вычислительная сложность составляет O(n²).
  */
 public final class DijkstraRouteFinder implements RouteFinder {
@@ -26,7 +21,9 @@ public final class DijkstraRouteFinder implements RouteFinder {
 
     private static final int INF = Integer.MAX_VALUE / 2;
 
-    /** Создаёт алгоритм поиска кратчайшего пути. */
+    /**
+     * Создаёт алгоритм поиска кратчайшего пути.
+     */
     public DijkstraRouteFinder() {
     }
 
@@ -35,8 +32,8 @@ public final class DijkstraRouteFinder implements RouteFinder {
      * суммарным временем перемещения.
      *
      * @param graph граф метрополитена
-     * @param from начальная станция
-     * @param to конечная станция
+     * @param from  начальная станция
+     * @param to    конечная станция
      * @return найденный маршрут или пустой Optional
      * @throws IllegalArgumentException при некорректных параметрах
      */
@@ -134,10 +131,10 @@ public final class DijkstraRouteFinder implements RouteFinder {
      * Выполняет релаксацию ребер выбранной вершины.
      *
      * @param graph граф метрополитена
-     * @param v индекс текущей вершины
-     * @param dist массив минимальных расстояний
-     * @param prev массив предшественников
-     * @param used массив обработанных вершин
+     * @param v     индекс текущей вершины
+     * @param dist  массив минимальных расстояний
+     * @param prev  массив предшественников
+     * @param used  массив обработанных вершин
      */
     private void relaxEdges(
             MetroGraph graph,
@@ -168,8 +165,8 @@ public final class DijkstraRouteFinder implements RouteFinder {
      * Восстанавливает маршрут по массиву предшественников.
      *
      * @param graph граф метрополитена
-     * @param prev массив предшественников
-     * @param dst индекс конечной станции
+     * @param prev  массив предшественников
+     * @param dst   индекс конечной станции
      * @return сформированный маршрут
      */
     private Route buildRoute(
@@ -202,8 +199,8 @@ public final class DijkstraRouteFinder implements RouteFinder {
      * Проверяет корректность входных параметров алгоритма.
      *
      * @param graph граф метрополитена
-     * @param from начальная станция
-     * @param to конечная станция
+     * @param from  начальная станция
+     * @param to    конечная станция
      * @throws IllegalArgumentException при некорректных данных
      */
     private void validateInput(
@@ -225,7 +222,7 @@ public final class DijkstraRouteFinder implements RouteFinder {
     /**
      * Проверяет принадлежность станции графу.
      *
-     * @param graph граф метрополитена
+     * @param graph   граф метрополитена
      * @param station проверяемая станция
      * @throws IllegalArgumentException если станция некорректна
      */

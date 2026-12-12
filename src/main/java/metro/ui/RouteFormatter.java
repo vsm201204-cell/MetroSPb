@@ -5,7 +5,9 @@ import metro.model.Station;
 
 import java.util.List;
 
-/** Преобразует маршрут в текстовое описание. */
+/**
+ * Преобразует маршрут в текстовое описание.
+ */
 final class RouteFormatter {
 
     /**
@@ -16,6 +18,7 @@ final class RouteFormatter {
 
     /**
      * Формирует текстовое описание маршрута.
+     *
      * @param route маршрут
      * @return результат операции
      */

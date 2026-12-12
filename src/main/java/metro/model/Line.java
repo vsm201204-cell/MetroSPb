@@ -1,6 +1,8 @@
 package metro.model;
 
-/** Линия метрополитена. Хранит ломаную, по которой она рисуется на схеме. */
+/**
+ * Линия метрополитена. Хранит ломаную, по которой она рисуется на схеме.
+ */
 public final class Line {
     private final int index;
     private final String name;
@@ -8,9 +10,10 @@ public final class Line {
 
     /**
      * Создаёт и инициализирует объект Line.
+     *
      * @param index индекс элемента
-     * @param name название
-     * @param path координаты ломаной
+     * @param name  название
+     * @param path  координаты ломаной
      */
     public Line(int index, String name, int[][] path) {
         this.index = index;
@@ -23,6 +26,7 @@ public final class Line {
 
     /**
      * Возвращает индекс объекта.
+     *
      * @return индекс объекта
      */
     public int getIndex() {
@@ -31,6 +35,7 @@ public final class Line {
 
     /**
      * Возвращает название объекта.
+     *
      * @return название объекта
      */
     public String getName() {
@@ -39,6 +44,7 @@ public final class Line {
 
     /**
      * Возвращает независимую копию геометрии линии.
+     *
      * @return копия вершин ломаной {x, y}
      */
     public int[][] getPath() {
@@ -51,6 +57,7 @@ public final class Line {
 
     /**
      * Возвращает название для текстового представления.
+     *
      * @return название для текстового представления
      */
     @Override
