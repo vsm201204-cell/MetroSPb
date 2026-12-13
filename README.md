@@ -23,7 +23,7 @@
 - Запуск готового JAR-файла из раздела Releases:
 
   ```powershell
-  java -jar MetroSPb-1.0-windows.jar
+  java -jar MetroSPb-1.0.jar
   ```
 
 Для самостоятельной сборки JAR-файла:
