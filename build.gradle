@@ -102,3 +102,11 @@ tasks.withType(Javadoc).configureEach {
     options.charSet = 'UTF-8'
     options.docEncoding = 'UTF-8'
 }
+tasks.named('javadoc', Javadoc) {
+    destinationDir = file("$projectDir/docs")
+    options.addBooleanOption('notimestamp', true)
+}
+
+tasks.named('build') {
+    dependsOn tasks.named('javadoc')
+}
